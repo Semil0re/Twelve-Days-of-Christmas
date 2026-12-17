@@ -7,8 +7,30 @@ namespace TwelveDaysTask
         static void Main(string[] args)
         {
             string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
-            int day = 3;
-            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+
+            Console.WriteLine("What day of Christmas is it?");
+            int day = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine($"Your gift of today is {day} {gifts[day - 1]}");
+            Console.WriteLine($"On the {day}th day of Christmas you will get ");
+            while (day > 0)
+            {
+                Console.WriteLine($"{day} {gifts[day - 1]}");
+                day = day - 1;
+            }
+            day = 1;
+            Console.WriteLine("The actual song goes:");
+            while (day < 4)
+            {
+                Console.WriteLine($"On the {day}st day of Christmas my true love sent to me ");
+                Console.WriteLine($"{day} {gifts[day - 1]}");
+                day = day + 1;
+            }
+            while (day < 13)
+            {
+                Console.WriteLine($"On the {day}th day of Christmas my true love sent to me ");
+                Console.WriteLine($"{day} {gifts[day - 1]}");
+                day = day + 1;
+            }
 
             //For a given input n, output the gift given on that day
             //For a given input n, output all the gifts for a given day
@@ -26,6 +48,39 @@ namespace TwelveDaysTask
             //Adapt your program so that the user has a choice at the start of which task they would like to do
 
 
+            if (day == 1)
+            {
+                Console.WriteLine($"On the 1st day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            }
+            else if (day == 2)
+            {
+                Console.WriteLine($"On the 2nd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            }
+            else
+            {
+                Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            }
+
+            if (day == 1)
+            {
+                Console.WriteLine($"On the 1st day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            }
+            else if (day == 2)
+            {
+                Console.WriteLine($"On the 2nd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+                day = day - 1;
+                Console.WriteLine($"{day} {gifts[day - 1]}");
+            }
+            else
+            {
+                Console.WriteLine($"On the 3rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+                day = day - 1;
+                Console.WriteLine($"{day} {gifts[day - 1]}");
+                day = day - 1;
+                Console.WriteLine($"{day} {gifts[day - 1]}");
+            }
+
+            day = 4;
         }
     }
 }
